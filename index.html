@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css" >
+    <title>Devine le nombre</title>
+</head>
+
+<body>
+    <div class="container">
+        <h1>🎯 Devine le nombre</h1>
+        <p class="description"> Deviner un nombre secret entre 1 et 100 </p>
+        <div class="number">?</div>
+
+        <input type="number" id="guess" placeholder="Entre un nombre..." min="1" max="100">
+
+        <button onclick="verifier()">Valider</button>
+        <p id="message">Bonne chance !</p>
+        <div class="stats">
+            Nombre de tentatives : <strong id="count">0</strong>
+        </div>
+        <br>
+        <button class="reset" onclick="recommencer()">
+            Nouvelle partie
+        </button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
