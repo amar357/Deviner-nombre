@@ -27,13 +27,13 @@ function verifier() {
     document.getElementById("count").textContent = compteur;
 
     if (n === nombreSecret) {
-        document.getElementById("message").textContent ="Bravo ! Tu as trouvé le nombre ",nombreSecret;
+        document.getElementById("message").textContent ="Bravo ! Tu as trouvé le nombre "+nombreSecret;
         termine = true;
         document.getElementById("guess").disabled = true;
     } else if (n > nombreSecret) {
-        document.getElementById("message").textContent ="⬇️ Le nombre recherché est plus petit que",n;
+        document.getElementById("message").textContent ="⬇️ Le nombre recherché est plus petit que"+n;
     } else {
-        document.getElementById("message").textContent = "⬆️ Le nombre recherché est plus grand que ",n;
+        document.getElementById("message").textContent = "⬆️ Le nombre recherché est plus grand que "+n;
     }
     document.getElementById("guess").value = "";
  }
